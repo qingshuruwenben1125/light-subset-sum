@@ -1,0 +1,31 @@
+{
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "memory": "10206444 kB",
+  "cache_getconf": {
+    "LEVEL1_ICACHE_SIZE": 32768,
+    "LEVEL1_DCACHE_SIZE": 49152,
+    "LEVEL2_CACHE_SIZE": 2097152,
+    "LEVEL3_CACHE_SIZE": 272629760
+  },
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "gcc": "gcc (Debian 14.2.0-19) 14.2.0",
+  "compile_flags": [
+    "-O2",
+    "-march=native",
+    "-fopenmp",
+    "-Wall",
+    "-Wextra",
+    "-DWORDS=<width>",
+    "-lm"
+  ]
+}

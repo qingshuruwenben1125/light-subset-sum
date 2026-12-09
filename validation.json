@@ -1,0 +1,15 @@
+{
+  "check_residue_tree": {
+    "cases": 2500,
+    "residue_checks": 45842688,
+    "shared_branches": 9522
+  },
+  "check_residue_hybrid": {
+    "cases": 2500,
+    "residue_checks": 136620928,
+    "flat_rows": 10985,
+    "tree_rows": 22037,
+    "shared_leaves": 10719,
+    "shared_from_bitmap_rows": 471
+  }
+}
